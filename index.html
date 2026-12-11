@@ -4,9 +4,76 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Suvenir - Relive your memories</title>
-    <script type="module" crossorigin src="/download-suvenir/assets/index-CWQHsMGw.js"></script>
-    <link rel="stylesheet" crossorigin href="/download-suvenir/assets/index-d5X2k0An.css">
+    <title>Suvenir – Scroll Your Photo Gallery Like TikTok (Free, Android &amp; iOS)</title>
+    <meta name="description" content="Suvenir is a free vertical photo feed app: scroll your gallery like TikTok, choose which folders to show, and swipe to delete photos to free up space.">
+    <link rel="canonical" href="https://sbro.dev/suvenir-app/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Suvenir">
+    <meta property="og:title" content="Suvenir – Scroll Your Photo Gallery Like TikTok (Free, Android &amp; iOS)">
+    <meta property="og:description" content="Suvenir is a free vertical photo feed app: scroll your gallery like TikTok, choose which folders to show, and swipe to delete photos to free up space.">
+    <meta property="og:url" content="https://sbro.dev/suvenir-app/">
+    <meta property="og:image" content="https://sbro.dev/suvenir-app/assets/frames/ezgif-frame-001.jpg">
+    <meta property="og:image:alt" content="Suvenir app showing a full-screen photo in a vertical, TikTok-style gallery feed">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Suvenir – Scroll Your Photo Gallery Like TikTok (Free, Android &amp; iOS)">
+    <meta name="twitter:description" content="Suvenir is a free vertical photo feed app: scroll your gallery like TikTok, choose which folders to show, and swipe to delete photos to free up space.">
+    <meta name="twitter:image" content="https://sbro.dev/suvenir-app/assets/frames/ezgif-frame-001.jpg">
+    <meta name="twitter:image:alt" content="Suvenir app showing a full-screen photo in a vertical, TikTok-style gallery feed">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Suvenir",
+      "description": "A vertical, TikTok-style feed for your own photos and videos. No algorithm, choose which folders to include, swipe to delete and see freed storage. All processing happens on-device.",
+      "url": "https://sbro.dev/suvenir-app/",
+      "image": "https://sbro.dev/suvenir-app/assets/frames/ezgif-frame-001.jpg",
+      "operatingSystem": "Android, iOS",
+      "applicationCategory": "PhotographyApplication",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "downloadUrl": [
+        "https://play.google.com/store/apps/details?id=com.suvenir",
+        "https://apps.apple.com/us/app/suvenir/id6755966106"
+      ],
+      "sameAs": [
+        "https://play.google.com/store/apps/details?id=com.suvenir",
+        "https://apps.apple.com/us/app/suvenir/id6755966106"
+      ],
+      "author": { "@type": "Person", "name": "Andrea Sbrogiò" }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I choose which folders appear in my feed?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Suvenir lets you pick exactly which folders of your gallery are included in the feed, so you can keep your camera roll and leave out screenshots, downloads or anything else." }
+        },
+        {
+          "@type": "Question",
+          "name": "Are photos I swipe to delete gone forever?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Not right away. Photos and videos you swipe to delete go to Suvenir's in-app trash first, so you can change your mind. When you empty it, on iOS they move to the Photos app's Recently Deleted album, while on Android they are deleted permanently and the storage is freed." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Suvenir free?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Suvenir is free to download on Google Play for Android and on the App Store for iPhone." }
+        },
+        {
+          "@type": "Question",
+          "name": "Do my photos leave my phone?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. All processing happens on your device. Your photos and videos are never uploaded, and there is no recommendation algorithm: the feed only shows your own media." }
+        }
+      ]
+    }
+    </script>
+
+    <script type="module" crossorigin src="/suvenir-app/assets/index-B-3Ss_4d.js"></script>
+    <link rel="stylesheet" crossorigin href="/suvenir-app/assets/index-CiQGW8SK.css">
   </head>
 
   <body class="bg-slate-50 relative overflow-x-hidden w-full">
@@ -30,13 +97,13 @@
     <!-- App Bar -->
     <nav id="app-bar">
       <div class="flex items-center gap-3">
-        <img src="assets/logo.png" alt="Suvenir Logo" class="w-8 h-8 object-contain">
-        <h1 class="text-xl tracking-wide font-suvenir text-slate-800 relative top-1">Suvenir</h1>
+        <img src="assets/logo.png" alt="Suvenir logo" class="w-8 h-8 object-contain">
+        <span class="text-xl tracking-wide font-suvenir text-slate-800 relative top-1">Suvenir</span>
       </div>
       <div>
         <button id="nav-download-btn"
                 class="bg-slate-900 text-white px-5 py-2.5 rounded-full font-medium text-sm hover:bg-slate-800 transition-colors shadow-lg shadow-pastel-purple/30">
-          Get App
+          Download Suvenir
         </button>
       </div>
     </nav>
@@ -49,24 +116,30 @@
 
         <!-- Hero Text -->
         <div class="flex-1 flex flex-col items-center lg:items-start text-center lg:text-left z-10">
-          <h2 class="text-5xl lg:text-7xl font-bold text-slate-900 mb-6 leading-tight tracking-wide">
-            Relive your <br /> <span class="text-pastel-purple">memories</span>
-          </h2>
+          <h1 class="text-5xl lg:text-7xl font-bold text-slate-900 mb-6 leading-tight tracking-wide">
+            Scroll your gallery <br /> <span class="text-pastel-purple">like TikTok</span>
+          </h1>
+          <p class="text-lg text-slate-600 mb-4 max-w-lg">
+          Suvenir is a free photo gallery app for Android and iOS that turns your camera roll into a vertical photo feed.
+          Swipe up through your own photos and videos like TikTok, with no algorithm deciding what you see.
+          </p>
           <p class="text-lg text-slate-600 mb-10 max-w-lg">
-          Stop doom scrolling and start exploring what truly matters. Suvenir brings back the life to your gallery,
-          letting you rediscover forgotten moments.
+          Choose which folders to include, swipe to delete photos you don't need and watch the freed storage add up.
+          Everything runs on your device, so you can relive your memories privately.
           </p>
 
           <div class="flex flex-row items-center gap-4">
-            <a href="https://play.google.com/store/apps/details?id=com.suvenir" target="_blank"
+            <a href="https://play.google.com/store/apps/details?id=com.suvenir" target="_blank" rel="noopener"
+               aria-label="Get Suvenir on Google Play for Android"
                                                                                 class="transition-transform hover:scale-105 active:scale-95">
-              <img src="assets/get_it_on_gp_en.svg" alt="Get it on Google Play" class="h-14">
+              <img src="assets/get_it_on_gp_en.svg" alt="Get Suvenir on Google Play" class="h-14">
             </a>
-            <a href="https://apps.apple.com/us/app/suvenir/id6755966106" target="_blank"
+            <a href="https://apps.apple.com/us/app/suvenir/id6755966106" target="_blank" rel="noopener"
+               aria-label="Download Suvenir on the App Store for iPhone"
                                                                          class="transition-transform hover:scale-105 active:scale-95">
               <img
                   src="assets/Download-on-the-App-Store/US/Download_on_App_Store/Black_lockup/SVG/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg"
-                  alt="Download on the App Store" class="h-14 pt-[2px]">
+                  alt="Download Suvenir on the App Store" class="h-14 pt-[2px]">
             </a>
           </div>
         </div>
@@ -79,7 +152,7 @@
             <!-- The notch -->
             <div class="absolute top-0 w-32 h-6 bg-slate-800 rounded-b-2xl z-20 left-1/2 -translate-x-1/2"></div>
             <!-- The image sequence canvas -->
-            <img id="phone-frame" src="assets/frames/ezgif-frame-001.jpg" alt="Suvenir App Frame"
+            <img id="phone-frame" src="assets/frames/ezgif-frame-001.jpg" alt="Suvenir app showing photos and videos in a vertical, TikTok-style gallery feed"
                                                                           class="bg-[#181818] w-full h-full object-cover">
           </div>
         </div>
@@ -103,7 +176,7 @@
                                                                           stroke-linejoin="round" />
             </svg>
           </div>
-          <h3 class="text-3xl text-slate-900 mb-4">No Addictive algorithms</h3>
+          <h2 class="text-3xl text-slate-900 mb-4">No addictive algorithms</h2>
           <p class="text-slate-600">
           Take a break from the endless noise. Suvenir's feed only shows your own photos and videos, putting you back in
           control of your digital well-being. 
@@ -125,7 +198,7 @@
               <path d="M14 11V17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
             </svg>
           </div>
-          <h3 class="text-3xl text-slate-900 mb-4">Clean up your phone</h3>
+          <h2 class="text-3xl text-slate-900 mb-4">Swipe to delete and clean up your phone</h2>
           <p class="text-slate-600 mb-6">
           Easily review and delete assets you no longer need. A clean swipe keeps your memories fresh and reclaims lost
           storage space.
@@ -158,7 +231,7 @@
                                                                                 stroke-linejoin="round" />
               </svg>
             </div>
-            <h3 class="text-3xl text-slate-900 mb-4">Travel back in time</h3>
+            <h2 class="text-3xl text-slate-900 mb-4">Travel back in time</h2>
             <p class="text-slate-600">
             Your device is a treasure trove of forgotten experiences. Suvenir effortlessly surfaces these past moments
             and makes them incredibly simple to share with friends and family. Relive the joy, and instantly connect.
@@ -184,27 +257,50 @@
           <!-- Fast -->
           <div class="glass p-8 rounded-3xl flex flex-col items-center text-center">
             <span class="text-4xl mb-4">⚡</span>
-            <h4 class="text-xl font-bold mb-2">Lightning Fast</h4>
+            <h3 class="text-xl font-bold mb-2">Lightning Fast</h3>
             <p class="text-slate-600 text-sm">Engineered natively to load all your device's images instantly with zero
             lag.</p>
           </div>
           <!-- Privacy -->
           <div class="glass p-8 rounded-3xl flex flex-col items-center text-center">
             <span class="text-4xl mb-4">🔒</span>
-            <h4 class="text-xl font-bold mb-2">Absolute Privacy</h4>
+            <h3 class="text-xl font-bold mb-2">Absolute Privacy</h3>
             <p class="text-slate-600 text-sm">100% locally processed. Your images and videos never leave your device.</p>
           </div>
           <!-- Customizable -->
           <div class="glass p-8 rounded-3xl flex flex-col items-center text-center">
             <span class="text-4xl mb-4">✨</span>
-            <h4 class="text-xl font-bold mb-2">Highly Customizable</h4>
+            <h3 class="text-xl font-bold mb-2">Choose Your Folders</h3>
             <p class="text-slate-600 text-sm">Choose exactly which folders appear in your feed to perfectly tailor your
             experience.</p>
           </div>
         </div>
       </section>
 
-      <!-- 4. Developer & Contact Section -->
+      <!-- 4. FAQ (keep in sync with the FAQPage JSON-LD in <head>) -->
+      <section id="faq" class="z-10 flex flex-col items-center">
+        <h2 class="text-4xl font-suvenir leading-relaxed text-slate-900 mb-12 text-center">Frequently asked questions</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 w-full">
+          <div class="glass p-8 rounded-3xl">
+            <h3 class="text-xl font-bold mb-2">Can I choose which folders appear in my feed?</h3>
+            <p class="text-slate-600">Yes. Suvenir lets you pick exactly which folders of your gallery are included in the feed, so you can keep your camera roll and leave out screenshots, downloads or anything else.</p>
+          </div>
+          <div class="glass p-8 rounded-3xl">
+            <h3 class="text-xl font-bold mb-2">Are photos I swipe to delete gone forever?</h3>
+            <p class="text-slate-600">Not right away. Photos and videos you swipe to delete go to Suvenir's in-app trash first, so you can change your mind. When you empty it, on iOS they move to the Photos app's Recently Deleted album, while on Android they are deleted permanently and the storage is freed.</p>
+          </div>
+          <div class="glass p-8 rounded-3xl">
+            <h3 class="text-xl font-bold mb-2">Is Suvenir free?</h3>
+            <p class="text-slate-600">Yes. Suvenir is free to download on Google Play for Android and on the App Store for iPhone.</p>
+          </div>
+          <div class="glass p-8 rounded-3xl">
+            <h3 class="text-xl font-bold mb-2">Do my photos leave my phone?</h3>
+            <p class="text-slate-600">No. All processing happens on your device. Your photos and videos are never uploaded, and there is no recommendation algorithm: the feed only shows your own media.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Developer & Contact Section -->
       <section id="developer" class="z-10">
         <div class="glass rounded-3xl p-8 lg:p-12 border border-white/50">
           <div class="flex flex-col lg:flex-row gap-12">
@@ -215,12 +311,12 @@
               <div class="flex flex-col md:flex-row items-center gap-8 md:gap-12 mb-8">
 
                 <div class="shrink-0"> 
-                  <img src="assets/sbro.jpg" alt="Andrea Sbrogio"
+                  <img src="assets/sbro.jpg" alt="Portrait of Andrea Sbrogio, developer of Suvenir"
                                              class="w-48 h-48 rounded-full object-cover shadow-lg border-4 border-white">
                 </div>
 
                 <div class="text-center md:text-left flex flex-col justify-center">
-                  <h4 class="text-xl font-bold text-slate-900">Andrea Sbrogio</h4>
+                  <h3 class="text-xl font-bold text-slate-900">Andrea Sbrogio</h3>
                   <p class="text-slate-500 text-sm">Computer Engineering Master’s student</p>
                   <p class="text-slate-500 text-sm">Politecnico di Milano</p>
                   <p class="text-slate-500 text-sm">mail: andrea.sbrogio.dev@gmail.com</p>
@@ -233,7 +329,7 @@
               computing play a key role. I enjoy tackling technical challenges that require efficiency, scalability, and
               clean architecture.
               </p>
-              <h4 class="text-xl font-bold text-slate-900 mb-2 mt-4">Why Suvenir?</h4>
+              <h3 class="text-xl font-bold text-slate-900 mb-2 mt-4">Why Suvenir?</h3>
               <p class="text-slate-600 leading-relaxed">
               Suvenir started as a personal challenge to explore mobile development in depth. After receiving strong
               interest and positive feedback, I decided to turn it into a real product. It represents my passion for
@@ -280,7 +376,7 @@
     <footer class="bg-white/40 backdrop-blur-md border-t border-white/30 py-10 mt-10 relative z-10 w-full px-6">
       <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
         <div class="flex items-center gap-2">
-          <img src="assets/logo.png" alt="Suvenir" class="w-6 h-6 object-contain grayscale opacity-60">
+          <img src="assets/logo.png" alt="Suvenir logo" class="w-6 h-6 object-contain grayscale opacity-60">
           <span class="font-suvenir text-slate-600 text-l">Suvenir</span>
         </div>
         <p class="text-slate-500 text-sm text-center md:text-left">
@@ -288,13 +384,13 @@
         </p>
         <div class="flex gap-4">
           <!-- Social Links placeholder -->
-          <a href="https://www.linkedin.com/in/andresbro/"
+          <a href="https://www.linkedin.com/in/andresbro/" aria-label="Andrea Sbrogio on LinkedIn" rel="noopener"
              class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 hover:bg-pastel-blue hover:text-slate-900 transition-colors">
-            <span class="text-sm">In</span>
+            <span class="text-sm" aria-hidden="true">In</span>
           </a>
-          <a href="https://github.com/AndreSbro03"
+          <a href="https://github.com/AndreSbro03" aria-label="Andrea Sbrogio on GitHub" rel="noopener"
              class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 hover:bg-pastel-pink hover:text-slate-900 transition-colors">
-            <span class="text-sm">Gh</span>
+            <span class="text-sm" aria-hidden="true">Gh</span>
           </a>
         </div>
       </div>
