@@ -96,15 +96,3 @@ const spaceObserver = new IntersectionObserver((entries) => {
 if (spaceCard) {
   spaceObserver.observe(spaceCard);
 }
-
-// Ensure App Bar gets a slight shadow/glass pop when scrolling down
-const appBar = document.getElementById('app-bar');
-window.addEventListener('scroll', () => {
-  if (window.scrollY > 50) {
-    appBar.classList.add('shadow-xl', 'shadow-pastel-purple/10', 'bg-white/70');
-    appBar.classList.remove('bg-glass-bg');
-  } else {
-    appBar.classList.remove('shadow-xl', 'shadow-pastel-purple/10', 'bg-white/70');
-    appBar.classList.add('bg-glass-bg');
-  }
-});

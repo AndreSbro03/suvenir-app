@@ -4,296 +4,374 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Suvenir - Relieve your memories</title>
+    <title>Suvenir – Scroll Your Photo Gallery Like TikTok (Free, Android &amp; iOS)</title>
+    <meta name="description" content="Suvenir is a free vertical photo feed app: scroll your gallery like TikTok, choose which folders to show, and swipe to delete photos to free up space.">
+    <link rel="canonical" href="https://sbro.dev/suvenir-app/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Suvenir">
+    <meta property="og:title" content="Suvenir – Scroll Your Photo Gallery Like TikTok (Free, Android &amp; iOS)">
+    <meta property="og:description" content="Suvenir is a free vertical photo feed app: scroll your gallery like TikTok, choose which folders to show, and swipe to delete photos to free up space.">
+    <meta property="og:url" content="https://sbro.dev/suvenir-app/">
+    <meta property="og:image" content="https://sbro.dev/suvenir-app/assets/frames/ezgif-frame-001.jpg">
+    <meta property="og:image:alt" content="Suvenir app showing a full-screen photo in a vertical, TikTok-style gallery feed">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Suvenir – Scroll Your Photo Gallery Like TikTok (Free, Android &amp; iOS)">
+    <meta name="twitter:description" content="Suvenir is a free vertical photo feed app: scroll your gallery like TikTok, choose which folders to show, and swipe to delete photos to free up space.">
+    <meta name="twitter:image" content="https://sbro.dev/suvenir-app/assets/frames/ezgif-frame-001.jpg">
+    <meta name="twitter:image:alt" content="Suvenir app showing a full-screen photo in a vertical, TikTok-style gallery feed">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Suvenir",
+      "description": "A vertical, TikTok-style feed for your own photos and videos. No algorithm, choose which folders to include, swipe to delete and see freed storage. All processing happens on-device.",
+      "url": "https://sbro.dev/suvenir-app/",
+      "image": "https://sbro.dev/suvenir-app/assets/frames/ezgif-frame-001.jpg",
+      "operatingSystem": "Android, iOS",
+      "applicationCategory": "PhotographyApplication",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "downloadUrl": [
+        "https://play.google.com/store/apps/details?id=com.suvenir",
+        "https://apps.apple.com/us/app/suvenir/id6755966106"
+      ],
+      "sameAs": [
+        "https://play.google.com/store/apps/details?id=com.suvenir",
+        "https://apps.apple.com/us/app/suvenir/id6755966106"
+      ],
+      "author": { "@type": "Person", "name": "Andrea Sbrogiò" }
+    }
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I choose which folders appear in my feed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Suvenir lets you pick exactly which folders of your gallery are included in the feed, so you can keep your camera roll and leave out screenshots, downloads or anything else."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are photos I swipe to delete gone forever?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not right away. Photos and videos you swipe to delete go to Suvenir's in-app trash first, so you can change your mind. When you empty it, on iOS they move to the Photos app's Recently Deleted album, while on Android they are deleted permanently and the storage is freed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I listen to my own music while scrolling?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Suvenir has its own app volume, so you can mute the sound of your videos and keep your music playing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Suvenir free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Suvenir is free to download on Google Play for Android and on the App Store for iPhone, and it currently has no ads."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do my photos leave my phone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. All processing happens on your device. Your photos and videos are never uploaded, and there is no recommendation algorithm: the feed only shows your own media."
+      }
+    }
+  ]
+}
+    </script>
+
+    <meta name="theme-color" content="#040F0F">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
     <link href="/src/style.css" rel="stylesheet">
   </head>
 
-  <body class="bg-slate-50 relative overflow-x-hidden w-full">
-
-    <!-- Background Bubbles (Fixed) -->
-    <div class="fixed top-0 left-0 w-full h-full overflow-hidden -z-10 bg-slate-50">
-      <div
-          class="absolute top-10 left-80 w-96 h-96 bg-pastel-pink rounded-full mix-blend-multiply filter blur-3xl opacity-50 animate-blob">
-      </div>
-      <div
-          class="absolute top-0 right-10 w-96 h-96 bg-pastel-blue rounded-full mix-blend-multiply filter blur-3xl opacity-50 animate-blob"
-          style="animation-delay: 2s;"></div>
-      <div
-          class="absolute -bottom-8 left-20 w-96 h-96 bg-pastel-yellow rounded-full mix-blend-multiply filter blur-3xl opacity-50 animate-blob"
-          style="animation-delay: 4s;"></div>
-      <div
-          class="absolute bottom-20 right-80 w-96 h-96 bg-pastel-green rounded-full mix-blend-multiply filter blur-3xl opacity-50 animate-blob"
-          style="animation-delay: 6s;"></div>
-    </div>
+  <body>
+    <!-- Line icons (lucide, 1.5 stroke), referenced with <use> -->
+    <svg xmlns="http://www.w3.org/2000/svg" class="hidden" aria-hidden="true">
+      <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><path d="M10 11v6"/><path d="M14 11v6"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+      <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.59 13.51 6.83 3.98"/><path d="m15.41 6.51-6.82 3.98"/></symbol>
+      <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10 12 3l9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><path d="M9 22V12h6v10"/></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></symbol>
+      <symbol id="i-folder" viewBox="0 0 24 24"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></symbol>
+      <symbol id="i-move" viewBox="0 0 24 24"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/><path d="M8 13h7"/><path d="m12 10 3 3-3 3"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+      <symbol id="i-open" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+      <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+      <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol>
+      <symbol id="i-ban" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+      <symbol id="i-restore" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><rect width="14" height="20" x="5" y="2" rx="2"/><path d="M12 18h.01"/></symbol>
+      <symbol id="i-github" viewBox="0 0 24 24"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></symbol>
+    </svg>
 
     <!-- App Bar -->
-    <nav id="app-bar">
-      <div class="flex items-center gap-3">
-        <img src="assets/logo.png" alt="Suvenir Logo" class="w-8 h-8 object-contain">
-        <h1 class="text-xl tracking-wide font-suvenir text-slate-800 relative top-1">Suvenir</h1>
-      </div>
-      <div>
-        <button id="nav-download-btn"
-                class="bg-slate-900 text-white px-5 py-2.5 rounded-full font-medium text-sm hover:bg-slate-800 transition-colors shadow-lg shadow-pastel-purple/30">
-          Get App
+    <nav id="app-bar" class="fixed inset-x-0 top-0 z-50 bg-ink-950/80 backdrop-blur-md border-b border-fg/[0.06]">
+      <div class="max-w-6xl mx-auto h-16 px-6 flex items-center justify-between">
+        <a href="#hero" class="flex items-center gap-3 rounded-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-periwinkle-light">
+          <img src="assets/logo.png" alt="Suvenir logo" width="28" height="28" class="w-7 h-7 rounded-md object-contain">
+          <span class="font-suvenir text-xl text-fg relative top-0.5">Suvenir</span>
+        </a>
+        <button id="nav-download-btn" aria-label="Download Suvenir"
+                class="h-9 px-4 rounded-[10px] bg-fg text-ink-950 text-sm font-medium transition-colors duration-150 ease-out hover:bg-fg/85 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-periwinkle-light">
+          Download
         </button>
       </div>
     </nav>
 
-    <!-- Main Content wrapper -->
-    <main class="pt-32 pb-20 px-6 max-w-7xl mx-auto flex flex-col gap-32">
+    <main class="max-w-6xl mx-auto px-6">
 
-      <!-- 1. Hero Section -->
-      <section id="hero" class="flex flex-col lg:flex-row items-center justify-between gap-12 mt-10">
-
-        <!-- Hero Text -->
-        <div class="flex-1 flex flex-col items-center lg:items-start text-center lg:text-left z-10">
-          <h2 class="text-5xl lg:text-7xl font-bold text-slate-900 mb-6 leading-tight tracking-wide">
-            Relieve your <br /> <span class="text-pastel-purple">memories</span>
-          </h2>
-          <p class="text-lg text-slate-600 mb-10 max-w-lg">
-          Stop doom scrolling and start exploring what truly matters. Suvenir brings back the life to your gallery,
-          letting you rediscover forgotten moments.
+      <!-- 1. Hero -->
+      <section id="hero" class="min-h-[min(100svh,960px)] pt-28 pb-16 lg:pt-16 lg:pb-0 grid lg:grid-cols-[1fr_auto] items-center gap-16 lg:gap-24">
+        <div class="max-w-xl">
+          <p class="rise flex items-center gap-2 text-sm text-fg-3 mb-6">
+            <span class="w-1.5 h-1.5 rounded-full bg-rose" aria-hidden="true"></span>
+            Free on Android and iPhone, no ads
           </p>
-
-          <div class="flex flex-row items-center gap-4">
-            <a href="https://play.google.com/store/apps/details?id=com.suvenir" target="_blank"
-                                                                                class="transition-transform hover:scale-105 active:scale-95">
-              <img src="assets/get_it_on_gp_en.svg" alt="Get it on Google Play" class="h-14">
+          <h1 class="rise rise-2 text-[44px] leading-[1.06] sm:text-6xl lg:text-[68px] lg:leading-[1.04] font-medium tracking-[-0.03em] text-fg">
+            Scroll your gallery <span class="text-periwinkle-light">like TikTok</span>
+          </h1>
+          <p class="rise rise-3 mt-6 text-lg leading-[30px] text-fg-2 max-w-[34rem]">
+            Suvenir turns your camera roll into a vertical, full-screen feed of your own photos and videos.
+            No algorithm and no uploads. Pick the folders you want, swipe through your memories and clean up as you go.
+          </p>
+          <div class="rise rise-3 mt-10 flex flex-wrap items-center gap-3">
+            <a href="https://play.google.com/store/apps/details?id=com.suvenir" target="_blank" rel="noopener"
+               aria-label="Get Suvenir on Google Play for Android" class="badge-link">
+              <img src="assets/get_it_on_gp_en.svg" alt="Get Suvenir on Google Play" class="h-12">
             </a>
-            <a href="https://apps.apple.com/us/app/suvenir/id6755966106" target="_blank"
-                                                                         class="transition-transform hover:scale-105 active:scale-95">
-              <img
-                  src="assets/Download-on-the-App-Store/US/Download_on_App_Store/Black_lockup/SVG/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg"
-                  alt="Download on the App Store" class="h-14 pt-[2px]">
+            <a href="https://apps.apple.com/us/app/suvenir/id6755966106" target="_blank" rel="noopener"
+               aria-label="Download Suvenir on the App Store for iPhone" class="badge-link">
+              <img src="assets/Download-on-the-App-Store/US/Download_on_App_Store/Black_lockup/SVG/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg"
+                   alt="Download Suvenir on the App Store" class="h-12">
             </a>
           </div>
         </div>
 
-        <!-- Hero Phone Animation -->
-        <div class="flex-1 flex justify-center lg:justify-end z-10 w-full perspective-1000">
-          <!-- The phone container -->
-          <div
-              class="relative w-[310px] h-[680px] bg-[#181818] rounded-[45px] shadow-2xl shadow-pastel-blue/40 border-[6px] border-slate-800 overflow-hidden transform rotate-[-5deg] hover:rotate-0 transition-transform duration-700 ease-out flex items-center justify-center">
-            <!-- The notch -->
-            <div class="absolute top-0 w-32 h-6 bg-slate-800 rounded-b-2xl z-20 left-1/2 -translate-x-1/2"></div>
-            <!-- The image sequence canvas -->
-            <img id="phone-frame" src="assets/frames/ezgif-frame-001.jpg" alt="Suvenir App Frame"
-                                                                          class="bg-[#181818] w-full h-full object-cover">
+        <!-- The product: the real app, playing -->
+        <div class="rise rise-3 justify-self-center lg:justify-self-end">
+          <div class="relative w-[280px] sm:w-[300px] p-2.5 rounded-[48px] bg-ink-800 border border-fg/[0.08] shadow-[0_40px_80px_-20px_rgba(0,0,0,0.8)]">
+            <div class="absolute top-2.5 left-1/2 -translate-x-1/2 w-24 h-6 rounded-b-2xl bg-ink-800 z-10" aria-hidden="true"></div>
+            <img id="phone-frame" src="assets/frames/ezgif-frame-001.jpg" width="1200" height="2668"
+                 alt="Suvenir app showing photos and videos in a vertical, TikTok-style gallery feed"
+                 class="block w-full aspect-[1200/2668] rounded-[38px] bg-ink-950 object-cover">
           </div>
         </div>
       </section>
 
-      <!-- 2. Features Main Section -->
-      <section id="features" class="grid grid-cols-1 md:grid-cols-2 gap-8 z-10">
+      <!-- 2. Features -->
+      <section id="features" class="py-16 lg:py-32 grid grid-cols-1 md:grid-cols-2 gap-4">
 
-        <!-- Feature: Anti-doom scrolling -->
-        <div
-            class="glass p-10 rounded-3xl flex flex-col justify-center transform transition-transform hover:-translate-y-2">
-          <div
-              class="w-14 h-14 bg-pastel-pink text-slate-800 rounded-2xl flex items-center justify-center mb-6 shadow-lg rotate-3">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="opacity-80">
-              <path
-                  d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"
-                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-              <path d="M15 9L9 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                                                          stroke-linejoin="round" />
-              <path d="M9 9L15 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                                                          stroke-linejoin="round" />
-            </svg>
-          </div>
-          <h3 class="text-3xl text-slate-900 mb-4">No Addictive algorithms</h3>
-          <p class="text-slate-600">
-          Take a break from the endless noise. Suvenir's feed only shows your own photos and videos, putting you back in
-          control of your digital well-being. 
-          </p>
-        </div>
-
-        <!-- Feature: Space saving -->
-        <div
-            class="glass p-10 rounded-3xl flex flex-col justify-center transform transition-transform hover:-translate-y-2"
-            id="space-saving-card">
-          <div
-              class="w-14 h-14 bg-pastel-blue text-slate-800 rounded-2xl flex items-center justify-center mb-6 shadow-lg -rotate-3">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="opacity-80">
-              <path d="M3 6H5H21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-              <path
-                  d="M8 6V4C8 3.46957 8.21071 2.96086 8.58579 2.58579C8.96086 2.21071 9.46957 2 10 2H14C14.5304 2 15.0391 2.21071 15.4142 2.58579C15.7893 2.96086 16 3.46957 16 4V6M19 6V20C19 20.5304 18.7893 21.0391 18.4142 21.4142C18.0391 21.7893 17.5304 22 17 22H7C6.46957 22 5.96086 21.7893 5.58579 21.4142C5.21071 21.0391 5 20.5304 5 20V6H19Z"
-                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-              <path d="M10 11V17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-              <path d="M14 11V17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
-          </div>
-          <h3 class="text-3xl text-slate-900 mb-4">Clean up your phone</h3>
-          <p class="text-slate-600 mb-6">
-          Easily review and delete assets you no longer need. A clean swipe keeps your memories fresh and reclaims lost
-          storage space.
-          </p>
-          <div class="mt-auto">
-            <div class="flex justify-between text-2xl font-semibold text-slate-700 mb-2">
-              <span>Space Freed</span>
-              <span id="bytes-freed">0 B</span>
-            </div>
-            <div
-                class="w-full bg-slate-200/50 rounded-full h-3 backdrop-blur-sm border border-white/40 overflow-hidden relative">
-              <div id="progress-bar-fill"
-                   class="bg-gradient-to-r from-pastel-blue to-pastel-purple h-3 rounded-full w-[0%] transition-all duration-[2000ms] ease-out">
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Feature: Rediscover memories -->
-        <div
-            class="glass p-10 rounded-3xl md:col-span-2 flex flex-col md:flex-row items-center gap-10 transform transition-transform hover:-translate-y-2">
-          <div class="flex-1">
-            <div
-                class="w-14 h-14 bg-pastel-yellow text-slate-800 rounded-2xl flex items-center justify-center mb-6 shadow-lg rotate-2">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="opacity-80">
-                <path
-                    d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"
-                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                <path d="M12 6V12L16 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                                                                stroke-linejoin="round" />
-              </svg>
-            </div>
-            <h3 class="text-3xl text-slate-900 mb-4">Travel back in time</h3>
-            <p class="text-slate-600">
-            Your device is a treasure trove of forgotten experiences. Suvenir effortlessly surface these past moments
-            and makes them incredibly simple to share with friends and family. Relieve the joy, and instantly connect.
+        <!-- Clean up: the trash and the freed space -->
+        <div id="space-saving-card" class="card md:col-span-2 p-8 lg:p-12 grid lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <svg class="icon text-fg-3 mb-6" aria-hidden="true"><use href="#i-trash"/></svg>
+            <h2 class="text-3xl lg:text-4xl leading-tight font-medium tracking-[-0.02em] text-fg">Swipe to delete, with a trash to change your mind</h2>
+            <p class="mt-4 text-fg-2 leading-relaxed max-w-md">
+              Spot a blurry shot or a duplicate while you scroll and swipe it away. It goes to Suvenir's trash first,
+              so nothing is lost by accident. Empty it when you're sure and see exactly how much space you got back.
             </p>
           </div>
-          <!-- Right side visual representation (optional) -->
-          <div class="flex-1 flex justify-center w-full relative h-[250px] hidden md:block">
-            <!-- Just a placeholder visual using colored blocks -->
-            <div
-                class="absolute w-40 h-40 bg-pastel-orange rounded-xl shadow-lg -rotate-6 bottom-10 left-[20%] opacity-80 backdrop-blur border border-white/50 animate-pulse">
+
+          <div class="rounded-2xl bg-ink-950 border border-fg/[0.08] p-5">
+            <div class="flex items-center justify-between">
+              <span class="text-sm font-medium text-fg">Trash</span>
+              <span class="text-xs text-fg-3 tabular-nums">3 items</span>
             </div>
-            <div
-                class="absolute w-48 h-48 bg-pastel-pink rounded-xl shadow-lg rotate-3 bottom-4 left-[40%] backdrop-blur border border-white/50">
+            <ul class="mt-4 grid grid-cols-3 gap-2">
+              <li><img src="assets/frames/ezgif-frame-061.jpg" alt="Photo of a library in Suvenir's trash" loading="lazy" class="w-full aspect-square rounded-lg object-cover"></li>
+              <li><img src="assets/frames/ezgif-frame-121.jpg" alt="Photo of a snowy slope in Suvenir's trash" loading="lazy" class="w-full aspect-square rounded-lg object-cover"></li>
+              <li><img src="assets/frames/ezgif-frame-169.jpg" alt="Photo of a garden pond in Suvenir's trash" loading="lazy" class="w-full aspect-square rounded-lg object-cover"></li>
+            </ul>
+            <div class="mt-4 flex gap-2 text-sm">
+              <span class="flex-1 h-9 flex items-center justify-center gap-2 rounded-lg bg-ink-800 text-fg-2"><svg class="icon w-4 h-4" aria-hidden="true"><use href="#i-restore"/></svg>Restore</span>
+              <span class="flex-1 h-9 flex items-center justify-center gap-2 rounded-lg bg-ink-800 text-fg-2"><svg class="icon w-4 h-4" aria-hidden="true"><use href="#i-trash"/></svg>Empty trash</span>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- 3. Secondary Features -->
-      <section id="secondary-features" class="z-10 text-center flex flex-col items-center">
-        <h2 class="text-4xl font-suvenir leading-relaxed text-slate-900 mb-16">Designed for you</h2>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 w-full">
-          <!-- Fast -->
-          <div class="glass p-8 rounded-3xl flex flex-col items-center text-center">
-            <span class="text-4xl mb-4">⚡</span>
-            <h4 class="text-xl font-bold mb-2">Lightning Fast</h4>
-            <p class="text-slate-600 text-sm">Engineered natively to load all your device's images instantly with zero
-            lag.</p>
-          </div>
-          <!-- Privacy -->
-          <div class="glass p-8 rounded-3xl flex flex-col items-center text-center">
-            <span class="text-4xl mb-4">🔒</span>
-            <h4 class="text-xl font-bold mb-2">Absolute Privacy</h4>
-            <p class="text-slate-600 text-sm">100% locally processed. Your images and videos never leave your device.</p>
-          </div>
-          <!-- Customizable -->
-          <div class="glass p-8 rounded-3xl flex flex-col items-center text-center">
-            <span class="text-4xl mb-4">✨</span>
-            <h4 class="text-xl font-bold mb-2">Highly Customizable</h4>
-            <p class="text-slate-600 text-sm">Choose exactly which folders appear in your feed to perfectly tailor your
-            experience.</p>
-          </div>
-        </div>
-      </section>
-
-      <!-- 4. Developer & Contact Section -->
-      <section id="developer" class="z-10">
-        <div class="glass rounded-3xl p-8 lg:p-12 border border-white/50">
-          <div class="flex flex-col lg:flex-row gap-12">
-            <!-- Developer Info -->
-            <div class="flex-[1.2] flex flex-col">
-              <h2 class="text-4xl text-slate-900 mb-8">About the Developer</h2>
-
-              <div class="flex flex-col md:flex-row items-center gap-8 md:gap-12 mb-8">
-
-                <div class="shrink-0"> 
-                  <img src="assets/sbro.jpg" alt="Andrea Sbrogio"
-                                             class="w-48 h-48 rounded-full object-cover shadow-lg border-4 border-white">
-                </div>
-
-                <div class="text-center md:text-left flex flex-col justify-center">
-                  <h4 class="text-xl font-bold text-slate-900">Andrea Sbrogio</h4>
-                  <p class="text-slate-500 text-sm">Computer Engineering Master’s student</p>
-                  <p class="text-slate-500 text-sm">Politecnico di Milano</p>
-                  <p class="text-slate-500 text-sm">mail: andrea.sbrogio.dev@gmail.com</p>
-                </div>
+            <div class="mt-6 pt-5 border-t border-fg/[0.08]">
+              <div class="flex items-baseline justify-between">
+                <span class="text-sm text-fg-2">Space freed</span>
+                <span id="bytes-freed" class="text-3xl font-medium text-rose tabular-nums">0 B</span>
               </div>
+              <div class="mt-3 h-1.5 rounded-full bg-ink-800 overflow-hidden">
+                <div id="progress-bar-fill" class="h-full w-0 rounded-full bg-rose transition-[width] duration-[2000ms] ease-out"></div>
+              </div>
+            </div>
+          </div>
+        </div>
 
+        <div class="card p-8 lg:p-10">
+          <svg class="icon text-fg-3 mb-6" aria-hidden="true"><use href="#i-ban"/></svg>
+          <h2 class="text-2xl font-medium tracking-[-0.01em] text-fg">Only your photos, no algorithm</h2>
+          <p class="mt-3 text-fg-2 leading-relaxed">
+            Nothing is trying to keep you hooked. The feed only shows the photos and videos already on your phone,
+            from the folders you choose, so you're back in control of your time.
+          </p>
+        </div>
 
-              <p class="text-slate-600 mb-4 leading-relaxed">
+        <div class="card p-8 lg:p-10">
+          <svg class="icon text-fg-3 mb-6" aria-hidden="true"><use href="#i-music"/></svg>
+          <h2 class="text-2xl font-medium tracking-[-0.01em] text-fg">Your music over your memories</h2>
+          <p class="mt-3 text-fg-2 leading-relaxed">
+            Let videos play with their own sound, or turn the app volume down and keep listening to your own music
+            while you scroll.
+          </p>
+        </div>
+
+        <div class="card md:col-span-2 p-8 lg:p-12 grid lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <svg class="icon text-fg-3 mb-6" aria-hidden="true"><use href="#i-clock"/></svg>
+            <h2 class="text-3xl lg:text-4xl leading-tight font-medium tracking-[-0.02em] text-fg">Travel back in time</h2>
+            <p class="mt-4 text-fg-2 leading-relaxed max-w-md">
+              Your phone holds years of moments you've forgotten about. Suvenir brings them back into view and makes
+              them easy to share with friends and family.
+            </p>
+          </div>
+          <div class="relative h-48 sm:h-72">
+            <img src="assets/frames/ezgif-frame-217.jpg" alt="A rediscovered photo of a town seen from above" loading="lazy"
+                 class="absolute left-[6%] top-6 w-[42%] aspect-[4/5] object-cover rounded-xl border-4 border-ink-800 -rotate-6 shadow-[0_20px_40px_-12px_rgba(0,0,0,0.7)]">
+            <img src="assets/frames/ezgif-frame-001.jpg" alt="A rediscovered photo of a football stadium at night" loading="lazy"
+                 class="absolute right-[6%] top-6 w-[42%] aspect-[4/5] object-cover rounded-xl border-4 border-ink-800 rotate-6 shadow-[0_20px_40px_-12px_rgba(0,0,0,0.7)]">
+            <img src="assets/frames/ezgif-frame-061.jpg" alt="A rediscovered photo of a library" loading="lazy"
+                 class="absolute left-1/2 -translate-x-1/2 top-0 w-[46%] aspect-[4/5] object-cover rounded-xl border-4 border-ink-800 shadow-[0_24px_48px_-12px_rgba(0,0,0,0.8)]">
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Everything else a gallery does -->
+      <section id="secondary-features" class="pb-24 lg:pb-32">
+        <h2 class="text-3xl lg:text-4xl font-medium tracking-[-0.02em] text-fg max-w-xl">Everything you expect from a gallery, inside the feed</h2>
+        <ul class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-10">
+          <li>
+            <svg class="icon text-periwinkle-light" aria-hidden="true"><use href="#i-folder"/></svg>
+            <h3 class="mt-4 text-base font-medium text-fg">Choose your folders</h3>
+            <p class="mt-1 text-sm leading-[22px] text-fg-2">Keep the camera roll, leave out screenshots and downloads.</p>
+          </li>
+          <li>
+            <svg class="icon text-periwinkle-light" aria-hidden="true"><use href="#i-share"/></svg>
+            <h3 class="mt-4 text-base font-medium text-fg">Share</h3>
+            <p class="mt-1 text-sm leading-[22px] text-fg-2">Send a photo or video to anyone, right from the feed.</p>
+          </li>
+          <li>
+            <svg class="icon text-periwinkle-light" aria-hidden="true"><use href="#i-open"/></svg>
+            <h3 class="mt-4 text-base font-medium text-fg">Open with</h3>
+            <p class="mt-1 text-sm leading-[22px] text-fg-2">Hand a file to your editor or any other app.</p>
+          </li>
+          <li>
+            <svg class="icon text-periwinkle-light" aria-hidden="true"><use href="#i-move"/></svg>
+            <h3 class="mt-4 text-base font-medium text-fg">Move to and copy to</h3>
+            <p class="mt-1 text-sm leading-[22px] text-fg-2">Sort photos into the right folder without leaving the app.</p>
+          </li>
+          <li>
+            <svg class="icon text-periwinkle-light" aria-hidden="true"><use href="#i-chart"/></svg>
+            <h3 class="mt-4 text-base font-medium text-fg">Stats tracker</h3>
+            <p class="mt-1 text-sm leading-[22px] text-fg-2">Keep an eye on your gallery and the space you've freed.</p>
+          </li>
+          <li>
+            <svg class="icon text-periwinkle-light" aria-hidden="true"><use href="#i-lock"/></svg>
+            <h3 class="mt-4 text-base font-medium text-fg">Runs on your phone</h3>
+            <p class="mt-1 text-sm leading-[22px] text-fg-2">All processing is local. Your photos and videos never leave your device.</p>
+          </li>
+          <li>
+            <svg class="icon text-periwinkle-light" aria-hidden="true"><use href="#i-phone"/></svg>
+            <h3 class="mt-4 text-base font-medium text-fg">Android and iPhone</h3>
+            <p class="mt-1 text-sm leading-[22px] text-fg-2">The same app on Google Play and the App Store.</p>
+          </li>
+          <li>
+            <svg class="icon text-periwinkle-light" aria-hidden="true"><use href="#i-heart"/></svg>
+            <h3 class="mt-4 text-base font-medium text-fg">Free, with no ads</h3>
+            <p class="mt-1 text-sm leading-[22px] text-fg-2">No subscription and nothing between you and your photos.</p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- 4. FAQ (keep in sync with the FAQPage JSON-LD in <head>) -->
+      <section id="faq" class="pb-24 lg:pb-32 grid lg:grid-cols-[1fr_2fr] gap-12">
+        <h2 class="text-3xl lg:text-4xl font-medium tracking-[-0.02em] text-fg">Questions</h2>
+        <div class="divide-y divide-fg/[0.08] border-y border-fg/[0.08]">
+          <div class="py-6">
+            <h3 class="text-lg font-medium text-fg">Can I choose which folders appear in my feed?</h3>
+            <p class="mt-2 text-fg-2 leading-relaxed">Yes. Suvenir lets you pick exactly which folders of your gallery are included in the feed, so you can keep your camera roll and leave out screenshots, downloads or anything else.</p>
+          </div>
+          <div class="py-6">
+            <h3 class="text-lg font-medium text-fg">Are photos I swipe to delete gone forever?</h3>
+            <p class="mt-2 text-fg-2 leading-relaxed">Not right away. Photos and videos you swipe to delete go to Suvenir's in-app trash first, so you can change your mind. When you empty it, on iOS they move to the Photos app's Recently Deleted album, while on Android they are deleted permanently and the storage is freed.</p>
+          </div>
+          <div class="py-6">
+            <h3 class="text-lg font-medium text-fg">Can I listen to my own music while scrolling?</h3>
+            <p class="mt-2 text-fg-2 leading-relaxed">Yes. Suvenir has its own app volume, so you can mute the sound of your videos and keep your music playing.</p>
+          </div>
+          <div class="py-6">
+            <h3 class="text-lg font-medium text-fg">Is Suvenir free?</h3>
+            <p class="mt-2 text-fg-2 leading-relaxed">Yes. Suvenir is free to download on Google Play for Android and on the App Store for iPhone, and it currently has no ads.</p>
+          </div>
+          <div class="py-6">
+            <h3 class="text-lg font-medium text-fg">Do my photos leave my phone?</h3>
+            <p class="mt-2 text-fg-2 leading-relaxed">No. All processing happens on your device. Your photos and videos are never uploaded, and there is no recommendation algorithm: the feed only shows your own media.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Developer -->
+      <section id="developer" class="pb-24 lg:pb-32">
+        <div class="card p-8 lg:p-12 grid lg:grid-cols-[1fr_2fr] gap-12">
+          <div>
+            <h2 class="text-3xl font-medium tracking-[-0.02em] text-fg">About the developer</h2>
+            <div class="mt-8 flex items-center gap-4">
+              <img src="assets/sbro.jpg" alt="Portrait of Andrea Sbrogio, developer of Suvenir" loading="lazy"
+                   class="w-16 h-16 shrink-0 rounded-full object-cover">
+              <div>
+                <h3 class="text-base font-medium text-fg">Andrea Sbrogio</h3>
+                <p class="text-sm text-fg-3">Computer Engineering Master’s student, Politecnico di Milano</p>
+              </div>
+            </div>
+            <a href="mailto:andrea.sbrogio.dev@gmail.com" class="mt-6 inline-block text-sm text-periwinkle-light hover:text-fg transition-colors duration-150">andrea.sbrogio.dev@gmail.com</a>
+          </div>
+          <div class="text-fg-2 leading-relaxed">
+            <p>
               I’m passionate about building complex software systems where performance optimization and parallel
-              computing play a key role. I enjoy tackling technical challenges that require efficiency, scalability, and
+              computing play a key role. I enjoy tackling technical challenges that require efficiency, scalability and
               clean architecture.
-              </p>
-              <h4 class="text-xl font-bold text-slate-900 mb-2 mt-4">Why Suvenir?</h4>
-              <p class="text-slate-600 leading-relaxed">
+            </p>
+            <h3 class="mt-8 text-base font-medium text-fg">Why Suvenir?</h3>
+            <p class="mt-2">
               Suvenir started as a personal challenge to explore mobile development in depth. After receiving strong
               interest and positive feedback, I decided to turn it into a real product. It represents my passion for
               technology and my desire to create something useful and meaningful.
-              </p>
-            </div>
-
-            <!-- Contact Form 
-              <div class="flex-1 bg-white/40 p-8 rounded-2xl flex flex-col">
-              <h3 class="text-2xl text-slate-900 mb-6">Get in touch</h3>
-              <form class="flex flex-col gap-4" onsubmit="event.preventDefault(); alert('Message sent (UI Template)!');">
-              <div class="flex flex-col gap-1">
-              <label for="name" class="text-sm font-semibold text-slate-700">Name</label>
-              <input type="text" id="name"
-              class="p-3 rounded-xl bg-white/60 border border-slate-200 outline-none focus:border-pastel-blue transition-colors"
-              placeholder="Your name" required>
-              </div>
-              <div class="flex flex-col gap-1">
-              <label for="email" class="text-sm font-semibold text-slate-700">Email</label>
-              <input type="email" id="email"
-              class="p-3 rounded-xl bg-white/60 border border-slate-200 outline-none focus:border-pastel-purple transition-colors"
-              placeholder="your@email.com" required>
-              </div>
-              <div class="flex flex-col gap-1">
-              <label for="message" class="text-sm font-semibold text-slate-700">Message</label>
-              <textarea id="message" rows="4"
-              class="p-3 rounded-xl bg-white/60 border border-slate-200 outline-none focus:border-pastel-green transition-colors resize-none"
-              placeholder="How can I help you?" required></textarea>
-              </div>
-              <button type="submit"
-              class="mt-2 bg-slate-900 text-white py-3 rounded-xl font-semibold hover:bg-slate-800 transition-colors shadow-lg shadow-pastel-purple/30">
-              Send Message
-              </button>
-              </form>
-              </div>
-            --> 
+            </p>
           </div>
         </div>
       </section>
-
     </main>
 
-    <!-- Footer -->
-    <footer class="bg-white/40 backdrop-blur-md border-t border-white/30 py-10 mt-10 relative z-10 w-full px-6">
-      <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
-        <div class="flex items-center gap-2">
-          <img src="assets/logo.png" alt="Suvenir" class="w-6 h-6 object-contain grayscale opacity-60">
-          <span class="font-suvenir text-slate-600 text-l">Suvenir</span>
-        </div>
-        <p class="text-slate-500 text-sm text-center md:text-left">
-        &copy; 2026 Andrea Sbrogio. All rights reserved.
-        </p>
-        <div class="flex gap-4">
-          <!-- Social Links placeholder -->
-          <a href="https://www.linkedin.com/in/andresbro/"
-             class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 hover:bg-pastel-blue hover:text-slate-900 transition-colors">
-            <span class="text-sm">In</span>
+    <footer class="border-t border-fg/[0.08]">
+      <div class="max-w-6xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+        <span class="font-suvenir text-lg text-fg-2">Suvenir</span>
+        <p class="text-sm text-fg-3">&copy; 2026 Andrea Sbrogio</p>
+        <div class="flex gap-2">
+          <a href="https://www.linkedin.com/in/andresbro/" aria-label="Andrea Sbrogio on LinkedIn" rel="noopener"
+             class="w-9 h-9 rounded-lg flex items-center justify-center text-fg-3 hover:text-fg hover:bg-ink-800 transition-colors duration-150">
+            <svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>
           </a>
-          <a href="https://github.com/AndreSbro03"
-             class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 hover:bg-pastel-pink hover:text-slate-900 transition-colors">
-            <span class="text-sm">Gh</span>
+          <a href="https://github.com/AndreSbro03" aria-label="Andrea Sbrogio on GitHub" rel="noopener"
+             class="w-9 h-9 rounded-lg flex items-center justify-center text-fg-3 hover:text-fg hover:bg-ink-800 transition-colors duration-150">
+            <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
           </a>
         </div>
       </div>

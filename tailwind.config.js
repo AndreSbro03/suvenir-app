@@ -6,31 +6,28 @@ export default {
   ],
   theme: {
     extend: {
+      // Built from the app's own palette (_kDarkBack, _kDarkContr, _kPrimary, _kSecondary)
       colors: {
-        'pastel-blue': '#64A4D1',
-        'pastel-pink': '#F4B6C2',
-        'pastel-yellow': '#FDFD96',
-        'pastel-green': '#80E0BB',
-        'pastel-purple': '#CDB2F1',
-        'pastel-orange': '#FFD1BA',
-        'glass-bg': 'rgba(255, 255, 255, 0.4)',
-        'glass-border': 'rgba(255, 255, 255, 0.2)',
+        ink: {
+          950: '#040F0F', // page, same as the app's dark background
+          900: '#0A1717', // card
+          800: '#112121', // raised
+        },
+        fg: {
+          DEFAULT: '#FCFFFC', // primary text, the app's dark-mode contrast color
+          2: '#A9B5B3',       // secondary text
+          3: '#7F8D8B',       // muted text and icons
+        },
+        periwinkle: { DEFAULT: '#6777B5', light: '#97A3D6' },
+        rose: '#D37089',
       },
       fontFamily: {
         'suvenir': ['TANSONGBIRD', 'sans-serif'],
-        'sans': ['Inter', 'system-ui', 'sans-serif'],
+        'sans': ['Figtree', 'system-ui', 'sans-serif'],
       },
-      animation: {
-        'blob': 'blob 7s infinite',
+      transitionTimingFunction: {
+        out: 'cubic-bezier(0.22, 1, 0.36, 1)',
       },
-      keyframes: {
-        blob: {
-          '0%': { transform: 'translate(0px, 0px) scale(1)' },
-          '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
-          '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
-          '100%': { transform: 'translate(0px, 0px) scale(1)' },
-        }
-      }
     },
   },
   plugins: [],
